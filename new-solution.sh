@@ -1,24 +1,36 @@
 #!/usr/bin/env bash
-# Run from inside a problem directory: ../new-solution.sh <ts|py>
+# Run from inside a problem directory: ../../new-solution.sh <ts|py>
 set -euo pipefail
 
-root="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-problem_dir="$(pwd)"
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
+problems_dir="$root/problems"
+problem_dir="$(pwd -P)"
 
 usage() {
-  echo "usage: (from a problem directory) ../new-solution.sh <ts|py>" >&2
+  echo "usage: (from a problem directory) ../../new-solution.sh <ts|py>" >&2
   exit 1
 }
 
 [[ $# -eq 1 ]] || usage
 case "$(echo "$1" | tr '[:upper:]' '[:lower:]')" in
-  ts | typescript) lang="TS"; template="$root/templates/ts" ;;
-  py | python) lang="py"; template="$root/templates/py" ;;
-  *) usage ;;
+ts | typescript)
+  lang="ts"
+  template="$root/templates/ts"
+  ;;
+py | python)
+  lang="py"
+  template="$root/templates/py"
+  ;;
+*) usage ;;
 esac
 
-if [[ "$(dirname "$problem_dir")" != "$root" || ! -f "$problem_dir/test_cases.txt" ]]; then
-  echo "error: run this from a problem directory, e.g. $root/0001-two-sum" >&2
+[[ -d "$template" ]] || {
+  echo "error: missing template $template" >&2
+  exit 1
+}
+
+if [[ "$(dirname "$problem_dir")" != "$problems_dir" || ! -f "$problem_dir/test_cases.txt" ]]; then
+  echo "error: run this from a problem directory, e.g. $problems_dir/0001-two-sum" >&2
   exit 1
 fi
 
@@ -41,11 +53,11 @@ dest="$problem_dir/$name"
 cp -R "$template" "$dest"
 for f in "$dest/README.md" "$dest/package.json"; do
   [[ -f "$f" ]] || continue
-  sed -e "s/__NAME__/$name/g" -e "s/__PROBLEM__/$problem/g" "$f" > "$f.tmp" && mv "$f.tmp" "$f"
+  sed -e "s/__NAME__/$name/g" -e "s/__PROBLEM__/$problem/g" "$f" >"$f.tmp" && mv "$f.tmp" "$f"
 done
 
 echo "Created $name/"
-if [[ "$lang" == "TS" ]]; then
+if [[ "$lang" == "ts" ]]; then
   echo "  cd $name && npm start && npm test"
 else
   echo "  cd $name && python3 main.py && python3 -m unittest -v"
