@@ -1,0 +1,7 @@
+152. Maximum Product Subarray — hints
+
+- Hint 1 (general): This resembles Maximum Subarray, but multiplying by a negative number changes the picture.
+
+- Hint 2 (narrower): A very negative product can become the largest one after multiplying by another negative. Tracking only the maximum is not enough.
+
+- Hint 3 (the approach): Track both the maximum and the minimum product of a subarray ending at each index. At each element, the new max and min are chosen from the element itself, element * previous max and element * previous min. Keep a global best.

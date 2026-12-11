@@ -1,0 +1,7 @@
+190. Reverse Bits — hints
+
+- Hint 1 (general): Bit i of the input becomes bit 31 - i of the output.
+
+- Hint 2 (narrower): You can build the answer one bit at a time: read the lowest bit of n and push it onto the result.
+
+- Hint 3 (the approach): Loop 32 times: shift the result left by one, OR in (n AND 1), then shift n right by one. In JS, finish with >>> 0 so the result is unsigned.

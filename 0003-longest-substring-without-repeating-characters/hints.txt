@@ -1,0 +1,7 @@
+3. Longest Substring Without Repeating Characters — hints
+
+- Hint 1 (general): Checking every substring is O(n^2) or worse. Look for a window you can grow and shrink as you go.
+
+- Hint 2 (narrower): Grow a window to the right. When adding a character creates a duplicate, shrink the window from the left until the duplicate is gone.
+
+- Hint 3 (the approach): Sliding window with a map from character to its last index. For each right index r, if s[r] was last seen at or after left, move left to lastIndex + 1. Update the best length with r - left + 1.

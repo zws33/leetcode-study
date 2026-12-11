@@ -1,0 +1,7 @@
+76. Minimum Window Substring — hints
+
+- Hint 1 (general): Brute force checks every substring. A window that expands and contracts avoids redoing work.
+
+- Hint 2 (narrower): Expand the right edge until the window contains everything in t, then shrink the left edge as far as possible while it still does. Record that window and continue.
+
+- Hint 3 (the approach): Keep a count map for t and a 'missing' counter (or a formed/required pair). Move right, decrementing needs; whenever nothing is missing, update the best window and advance left, restoring needs until something is missing again. O(|s| + |t|).

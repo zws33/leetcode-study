@@ -1,0 +1,7 @@
+200. Number of Islands — hints
+
+- Hint 1 (general): Each island is a connected component. How do you make sure you count a component exactly once?
+
+- Hint 2 (narrower): When you find unvisited land, explore everything connected to it and mark it so you never count it again.
+
+- Hint 3 (the approach): Scan every cell. On an unvisited '1', increment the count and flood-fill (DFS or BFS) through its 4-directional land neighbours, marking them visited (or overwriting them with '0').

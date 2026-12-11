@@ -1,0 +1,7 @@
+79. Word Search — hints
+
+- Hint 1 (general): The word could start at any cell, and at each step there are up to four choices. This is a search problem.
+
+- Hint 2 (narrower): Explore paths depth-first, and undo your choices when a path fails. You also need to stop a single path from revisiting a cell.
+
+- Hint 3 (the approach): Backtracking DFS from every cell: dfs(r, c, i) fails when out of bounds or board[r][c] != word[i]. Otherwise temporarily mark the cell (e.g. '#'), recurse into the four neighbours with i + 1, then restore the cell. Succeed when i == word.length.

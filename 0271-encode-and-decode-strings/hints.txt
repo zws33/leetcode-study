@@ -1,0 +1,7 @@
+271. Encode and Decode Strings — hints
+
+- Hint 1 (general): Joining with a delimiter breaks as soon as a string contains that delimiter. The decoder needs another way to find where each string ends.
+
+- Hint 2 (narrower): What if each piece told the decoder exactly how many characters to read next?
+
+- Hint 3 (the approach): Length-prefix each string: encode as length + '#' + string for every element. To decode, read digits up to the '#', parse the length L, take the next L characters as one string, and repeat from there.

@@ -1,0 +1,7 @@
+377. Combination Sum IV — hints
+
+- Hint 1 (general): Order matters here, so this is closer to climbing stairs than to coin-change combinations.
+
+- Hint 2 (narrower): The number of sequences that sum to t depends on the number that sum to t - x for each x in nums, because x can be the last element.
+
+- Hint 3 (the approach): dp[0] = 1; for t from 1 to target, dp[t] = sum of dp[t - x] over x in nums with x <= t. Note the loop order: target is the outer loop, nums the inner.

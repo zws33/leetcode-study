@@ -1,0 +1,33 @@
+424. Longest Repeating Character Replacement — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: basic ---
+Input:
+  s = "ABAB"
+  k = 2
+Output: 4
+
+--- Case 2: one change ---
+Input:
+  s = "AABABBA"
+  k = 1
+Output: 4
+
+--- Case 3: no changes allowed ---
+Input:
+  s = "AABBBCC"
+  k = 0
+Output: 3
+
+--- Case 4: k covers everything ---
+Input:
+  s = "ABCD"
+  k = 4
+Output: 4
+
+--- Case 5: single char ---
+Input:
+  s = "A"
+  k = 0
+Output: 1

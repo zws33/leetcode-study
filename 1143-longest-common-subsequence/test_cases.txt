@@ -1,0 +1,33 @@
+1143. Longest Common Subsequence — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: basic ---
+Input:
+  text1 = "abcde"
+  text2 = "ace"
+Output: 3
+
+--- Case 2: identical ---
+Input:
+  text1 = "abc"
+  text2 = "abc"
+Output: 3
+
+--- Case 3: nothing in common ---
+Input:
+  text1 = "abc"
+  text2 = "def"
+Output: 0
+
+--- Case 4: interleaved ---
+Input:
+  text1 = "bsbininm"
+  text2 = "jmjkbkjkv"
+Output: 1
+
+--- Case 5: repeated letters ---
+Input:
+  text1 = "oxcpqrsvwf"
+  text2 = "shmtulqrypy"
+Output: 2

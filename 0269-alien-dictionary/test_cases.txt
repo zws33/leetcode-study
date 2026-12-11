@@ -1,0 +1,34 @@
+269. Alien Dictionary — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Every case below has exactly one valid answer except "partial order": the words only show that b comes before d, so any arrangement of a, b, c, d with b before d is valid (e.g. "abcd" or "cbad"). A test for that case should check the constraint rather than an exact string.
+
+--- Case 1: example ---
+Input:
+  words = ["wrt", "wrf", "er", "ett", "rftt"]
+Output: "wertf"
+
+--- Case 2: two letters ---
+Input:
+  words = ["z", "x"]
+Output: "zx"
+
+--- Case 3: contradiction ---
+Input:
+  words = ["z", "x", "z"]
+Output: ""
+
+--- Case 4: prefix after longer word ---
+Input:
+  words = ["abc", "ab"]
+Output: ""
+
+--- Case 5: single word ---
+Input:
+  words = ["z", "z"]
+Output: "z"
+
+--- Case 6: partial order ---
+Input:
+  words = ["ab", "adc"]
+Output: "abcd"

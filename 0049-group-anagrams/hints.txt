@@ -1,0 +1,7 @@
+49. Group Anagrams — hints
+
+- Hint 1 (general): Anagrams have something in common that you can compute from each string alone.
+
+- Hint 2 (narrower): If every anagram mapped to the same canonical key, you could group with a hash map.
+
+- Hint 3 (the approach): Map key -> list of strings, where the key is the sorted string (O(k log k)) or a 26-slot letter-count tuple/string (O(k)). Append each word to its key's list and return the map's values.

@@ -1,0 +1,34 @@
+347. Top K Frequent Elements — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+The answer may be returned in any order.
+
+--- Case 1: basic ---
+Input:
+  nums = [1, 1, 1, 2, 2, 3]
+  k = 2
+Output: [1, 2]
+
+--- Case 2: single ---
+Input:
+  nums = [1]
+  k = 1
+Output: [1]
+
+--- Case 3: negatives ---
+Input:
+  nums = [4, -1, -1, 4, 4, 2]
+  k = 2
+Output: [4, -1]
+
+--- Case 4: all ---
+Input:
+  nums = [5, 6, 7]
+  k = 3
+Output: [5, 6, 7]
+
+--- Case 5: top one ---
+Input:
+  nums = [3, 0, 1, 0]
+  k = 1
+Output: [0]

@@ -1,0 +1,34 @@
+572. Subtree of Another Tree — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Binary trees are written in level order with null for a missing child (LeetCode style), e.g. [1, null, 2] is a root 1 with right child 2. Trailing nulls are omitted.
+
+--- Case 1: found ---
+Input:
+  root = [3, 4, 5, 1, 2]
+  subRoot = [4, 1, 2]
+Output: true
+
+--- Case 2: extra descendant ---
+Input:
+  root = [3, 4, 5, 1, 2, null, null, null, null, 0]
+  subRoot = [4, 1, 2]
+Output: false
+
+--- Case 3: whole tree ---
+Input:
+  root = [1, 2, 3]
+  subRoot = [1, 2, 3]
+Output: true
+
+--- Case 4: leaf ---
+Input:
+  root = [1, 2, 3]
+  subRoot = [3]
+Output: true
+
+--- Case 5: value matches, shape doesn't ---
+Input:
+  root = [1, 1]
+  subRoot = [1, null, 1]
+Output: false

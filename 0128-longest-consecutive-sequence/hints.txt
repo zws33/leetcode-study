@@ -1,0 +1,7 @@
+128. Longest Consecutive Sequence — hints
+
+- Hint 1 (general): Sorting solves it in O(n log n). To reach O(n), you need constant-time membership checks.
+
+- Hint 2 (narrower): Only start counting from numbers that are the beginning of a run. What tells you a number is the start of a run?
+
+- Hint 3 (the approach): Put every value in a hash set. For each value x where x - 1 is NOT in the set, count upward x+1, x+2, ... while the values are in the set. Each element is visited a constant number of times overall.

@@ -1,0 +1,7 @@
+55. Jump Game — hints
+
+- Hint 1 (general): You don't need to know which path you take, only how far you could possibly get.
+
+- Hint 2 (narrower): As you scan left to right, track the furthest index reachable so far. Ask what it means if you reach an index beyond it.
+
+- Hint 3 (the approach): Greedy: keep maxReach; for each i, return false if i > maxReach, otherwise set maxReach = max(maxReach, i + nums[i]). Return true at the end. (Scanning backwards with a 'goal' index also works.)

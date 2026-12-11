@@ -1,0 +1,7 @@
+253. Meeting Rooms II — hints
+
+- Hint 1 (general): The answer is the peak number of meetings running at the same moment.
+
+- Hint 2 (narrower): Process meetings in order of start time. When a new one starts, check whether a room has already been freed, and in particular the room that frees up earliest.
+
+- Hint 3 (the approach): Sort by start; keep a min-heap of end times for rooms in use. For each meeting, pop the heap top if it is <= the start (that room is free), then push this meeting's end. The answer is the heap's maximum size. (Two sorted arrays of starts and ends with two pointers also works.)

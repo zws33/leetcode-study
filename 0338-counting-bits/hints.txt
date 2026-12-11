@@ -1,0 +1,7 @@
+338. Counting Bits — hints
+
+- Hint 1 (general): You could count each number's bits from scratch, but the answers for smaller numbers are already sitting in your array.
+
+- Hint 2 (narrower): How does i relate to i with its last bit removed (i >> 1)? Or to i with its lowest set bit cleared?
+
+- Hint 3 (the approach): Dynamic programming: ans[i] = ans[i >> 1] + (i AND 1). (Alternatively ans[i] = ans[i AND (i - 1)] + 1.) Fill the array from 1 to n.

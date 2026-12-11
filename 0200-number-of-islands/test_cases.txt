@@ -1,0 +1,28 @@
+200. Number of Islands — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: one island ---
+Input:
+  grid = [["1", "1", "1", "1", "0"], ["1", "1", "0", "1", "0"], ["1", "1", "0", "0", "0"], ["0", "0", "0", "0", "0"]]
+Output: 1
+
+--- Case 2: three islands ---
+Input:
+  grid = [["1", "1", "0", "0", "0"], ["1", "1", "0", "0", "0"], ["0", "0", "1", "0", "0"], ["0", "0", "0", "1", "1"]]
+Output: 3
+
+--- Case 3: all water ---
+Input:
+  grid = [["0", "0"], ["0", "0"]]
+Output: 0
+
+--- Case 4: diagonal is not connected ---
+Input:
+  grid = [["1", "0"], ["0", "1"]]
+Output: 2
+
+--- Case 5: U shape ---
+Input:
+  grid = [["1", "0", "1"], ["1", "0", "1"], ["1", "1", "1"]]
+Output: 1

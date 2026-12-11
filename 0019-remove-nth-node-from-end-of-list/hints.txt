@@ -1,0 +1,7 @@
+19. Remove Nth Node From End of List — hints
+
+- Hint 1 (general): Two passes (count the length, then walk to the node before the target) work. Can you do it in one?
+
+- Hint 2 (narrower): If two pointers start n nodes apart and move together, where is the trailing one when the leading one reaches the end?
+
+- Hint 3 (the approach): Start a dummy node before head. Advance a fast pointer n + 1 steps from the dummy, then move fast and slow together until fast is null. slow is now just before the target: set slow.next = slow.next.next and return dummy.next.

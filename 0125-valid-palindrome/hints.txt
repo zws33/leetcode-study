@@ -1,0 +1,7 @@
+125. Valid Palindrome — hints
+
+- Hint 1 (general): Building a cleaned copy and reversing it works. Can you avoid the extra memory?
+
+- Hint 2 (narrower): Compare characters from both ends, moving inward.
+
+- Hint 3 (the approach): Two pointers: skip non-alphanumeric characters from each side, compare the lowercase characters, return false on a mismatch, and move both pointers inward until they cross.

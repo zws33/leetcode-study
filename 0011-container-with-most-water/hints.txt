@@ -1,0 +1,7 @@
+11. Container With Most Water — hints
+
+- Hint 1 (general): The area is width times the shorter of the two heights. Start with the widest possible container.
+
+- Hint 2 (narrower): When you narrow the container, moving the taller line inward can never help, because the shorter line still limits the height.
+
+- Hint 3 (the approach): Two pointers at both ends: record the area, then move the pointer at the shorter line inward. Repeat until the pointers meet.

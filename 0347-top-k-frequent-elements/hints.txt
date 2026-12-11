@@ -1,0 +1,7 @@
+347. Top K Frequent Elements — hints
+
+- Hint 1 (general): Start by counting how often each value appears. The question is how to pick the top k without fully sorting.
+
+- Hint 2 (narrower): A frequency can never exceed n, so frequencies can be used as array indices. A size-k heap is another option.
+
+- Hint 3 (the approach): Bucket sort: count with a hash map, then make buckets where bucket[f] lists the values seen f times. Walk the buckets from high f to low, collecting values until you have k. That is O(n). (A min-heap of size k gives O(n log k).)

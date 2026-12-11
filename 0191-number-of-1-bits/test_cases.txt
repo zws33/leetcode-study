@@ -1,0 +1,28 @@
+191. Number of 1 Bits — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: 11 = 1011 ---
+Input:
+  n = 11
+Output: 3
+
+--- Case 2: 128 = 10000000 ---
+Input:
+  n = 128
+Output: 1
+
+--- Case 3: large value ---
+Input:
+  n = 2147483645
+Output: 30
+
+--- Case 4: one ---
+Input:
+  n = 1
+Output: 1
+
+--- Case 5: 255 ---
+Input:
+  n = 255
+Output: 8

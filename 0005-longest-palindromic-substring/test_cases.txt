@@ -1,0 +1,29 @@
+5. Longest Palindromic Substring — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+For "babad", both "bab" and "aba" are correct. Every other case has a unique answer.
+
+--- Case 1: odd length ---
+Input:
+  s = "babad"
+Output: "bab"
+
+--- Case 2: even length ---
+Input:
+  s = "cbbd"
+Output: "bb"
+
+--- Case 3: single ---
+Input:
+  s = "a"
+Output: "a"
+
+--- Case 4: whole string ---
+Input:
+  s = "racecar"
+Output: "racecar"
+
+--- Case 5: embedded ---
+Input:
+  s = "forgeeksskeegfor"
+Output: "geeksskeeg"

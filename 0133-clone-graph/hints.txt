@@ -1,0 +1,7 @@
+133. Clone Graph — hints
+
+- Hint 1 (general): Copying a node is easy. The hard part is wiring neighbours together without looping forever on cycles or making two copies of one node.
+
+- Hint 2 (narrower): Remember which original nodes you have already copied, and map each one to its copy.
+
+- Hint 3 (the approach): DFS or BFS with a hash map from original node to clone. On reaching a node, create and record its clone if it isn't in the map yet, then fill the clone's neighbours with the clones of the original's neighbours (recursing or enqueuing as needed).

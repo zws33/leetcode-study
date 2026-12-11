@@ -1,0 +1,29 @@
+190. Reverse Bits — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+In JavaScript/TypeScript, bitwise operators return signed 32-bit values; use `>>> 0` to get the unsigned result.
+
+--- Case 1: example ---
+Input:
+  n = 43261596
+Output: 964176192
+
+--- Case 2: high bits set ---
+Input:
+  n = 4294967293
+Output: 3221225471
+
+--- Case 3: one ---
+Input:
+  n = 1
+Output: 2147483648
+
+--- Case 4: zero ---
+Input:
+  n = 0
+Output: 0
+
+--- Case 5: top bit only ---
+Input:
+  n = 2147483648
+Output: 1

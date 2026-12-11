@@ -1,0 +1,33 @@
+242. Valid Anagram — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: anagram ---
+Input:
+  s = "anagram"
+  t = "nagaram"
+Output: true
+
+--- Case 2: not anagram ---
+Input:
+  s = "rat"
+  t = "car"
+Output: false
+
+--- Case 3: different lengths ---
+Input:
+  s = "a"
+  t = "ab"
+Output: false
+
+--- Case 4: same letters, different counts ---
+Input:
+  s = "aacc"
+  t = "ccac"
+Output: false
+
+--- Case 5: identical ---
+Input:
+  s = "listen"
+  t = "listen"
+Output: true

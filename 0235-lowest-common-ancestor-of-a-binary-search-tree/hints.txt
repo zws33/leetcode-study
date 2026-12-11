@@ -1,0 +1,7 @@
+235. Lowest Common Ancestor of a Binary Search Tree — hints
+
+- Hint 1 (general): The BST ordering tells you which side of a node each of p and q is on, without searching.
+
+- Hint 2 (narrower): While both targets are on the same side of the current node, the LCA is on that side as well. What does it mean when they are on different sides?
+
+- Hint 3 (the approach): Start at the root. If both p and q are smaller, go left; if both are larger, go right; otherwise (they split, or one equals the current node) the current node is the LCA. O(h) time and O(1) space iteratively.

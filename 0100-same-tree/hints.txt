@@ -1,0 +1,7 @@
+100. Same Tree — hints
+
+- Hint 1 (general): Two trees are equal when their roots match and the corresponding subtrees are equal.
+
+- Hint 2 (narrower): Think about the base cases first: both nodes null, or only one of them null.
+
+- Hint 3 (the approach): Recursion: return true if both are null; false if exactly one is null or the values differ; otherwise isSame(p.left, q.left) && isSame(p.right, q.right).

@@ -1,0 +1,7 @@
+124. Binary Tree Maximum Path Sum — hints
+
+- Hint 1 (general): The best path bends at exactly one highest node. Consider every node as that turning point.
+
+- Hint 2 (narrower): A path you return to a parent can only extend down one side. A path that turns at the current node can use both sides. Those are two different quantities.
+
+- Hint 3 (the approach): Post-order DFS returning the best single-branch gain: gain(node) = node.val + max(0, gain(left), gain(right)). At each node, update a global answer with node.val + max(0, gain(left)) + max(0, gain(right)).

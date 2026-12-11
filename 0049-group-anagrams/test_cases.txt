@@ -1,0 +1,29 @@
+49. Group Anagrams — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+The order of groups, and of strings within a group, does not matter.
+
+--- Case 1: basic ---
+Input:
+  strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
+Output: [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]
+
+--- Case 2: empty string ---
+Input:
+  strs = [""]
+Output: [[""]]
+
+--- Case 3: single ---
+Input:
+  strs = ["a"]
+Output: [["a"]]
+
+--- Case 4: same letters, different counts ---
+Input:
+  strs = ["ab", "ba", "aab", "abb"]
+Output: [["ab", "ba"], ["aab"], ["abb"]]
+
+--- Case 5: duplicates kept ---
+Input:
+  strs = ["abc", "cba", "abc"]
+Output: [["abc", "cba", "abc"]]

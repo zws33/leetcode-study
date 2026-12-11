@@ -1,0 +1,22 @@
+211. Design Add and Search Words Data Structure — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Design problems are written as two parallel arrays: `operations` holds the method names (the first one is the constructor) and `arguments` holds each call's arguments. `Output` holds each call's return value, with null for the constructor and void methods.
+
+--- Case 1: example ---
+Input:
+  operations = ["WordDictionary", "addWord", "addWord", "addWord", "search", "search", "search", "search"]
+  arguments = [[], ["bad"], ["dad"], ["mad"], ["pad"], ["bad"], [".ad"], ["b.."]]
+Output: [null, null, null, null, false, true, true, true]
+
+--- Case 2: length must match ---
+Input:
+  operations = ["WordDictionary", "addWord", "search", "search"]
+  arguments = [[], ["a"], ["."], [".."]]
+Output: [null, null, true, false]
+
+--- Case 3: prefix is not a word ---
+Input:
+  operations = ["WordDictionary", "addWord", "search", "search"]
+  arguments = [[], ["abc"], ["ab"], ["a.c"]]
+Output: [null, null, false, true]

@@ -1,0 +1,7 @@
+91. Decode Ways — hints
+
+- Hint 1 (general): At each position you can consume one digit or two digits, as long as the result is a valid letter.
+
+- Hint 2 (narrower): The number of ways to decode s[i:] depends only on the ways to decode s[i+1:] and s[i+2:]. Be careful with zeros.
+
+- Hint 3 (the approach): dp from the end: dp[n] = 1. If s[i] == '0' then dp[i] = 0; otherwise dp[i] = dp[i+1], plus dp[i+2] when s[i..i+1] is between 10 and 26.

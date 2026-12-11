@@ -1,0 +1,7 @@
+54. Spiral Matrix — hints
+
+- Hint 1 (general): The spiral is made of concentric rings, and each ring is four straight passes.
+
+- Hint 2 (narrower): Keep four boundaries (top, bottom, left, right) and shrink one after finishing each side. Be careful when only a single row or column is left.
+
+- Hint 3 (the approach): Loop while top <= bottom and left <= right: go left to right along top (top++), top to bottom along right (right--), then if top <= bottom go right to left along bottom (bottom--), and if left <= right go bottom to top along left (left++).

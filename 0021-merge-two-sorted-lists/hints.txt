@@ -1,0 +1,7 @@
+21. Merge Two Sorted Lists — hints
+
+- Hint 1 (general): At each step, the next node of the result is the smaller of the two current heads.
+
+- Hint 2 (narrower): Handling the head of the result specially makes the code messy. A placeholder node removes that special case.
+
+- Hint 3 (the approach): Use a dummy node and a tail pointer. While both lists are non-empty, attach the smaller head to the tail and advance that list. Then attach whichever list remains. Return dummy.next.

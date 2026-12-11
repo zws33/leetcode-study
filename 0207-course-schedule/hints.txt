@@ -1,0 +1,7 @@
+207. Course Schedule — hints
+
+- Hint 1 (general): Model the courses and prerequisites as a directed graph. What structure would make finishing impossible?
+
+- Hint 2 (narrower): You are looking for a cycle. Either detect one directly, or try to produce an ordering and see whether it includes every course.
+
+- Hint 3 (the approach): Kahn's algorithm: compute in-degrees, queue every course with in-degree 0, and repeatedly pop and decrement its neighbours, enqueuing those that drop to 0. All courses can be finished exactly when every course gets popped. (DFS with white/grey/black colouring also works.)

@@ -1,0 +1,7 @@
+252. Meeting Rooms — hints
+
+- Hint 1 (general): Two meetings conflict when one starts before the other ends. Can you avoid checking every pair?
+
+- Hint 2 (narrower): If the meetings were in chronological order, where could a conflict show up?
+
+- Hint 3 (the approach): Sort by start time and check each adjacent pair: if any meeting starts before the previous one ends, return false.

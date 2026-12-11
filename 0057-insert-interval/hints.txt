@@ -1,0 +1,7 @@
+57. Insert Interval — hints
+
+- Hint 1 (general): The input is already sorted, so a single linear pass is enough. Think about which intervals fall entirely before, overlap with, and fall entirely after the new one.
+
+- Hint 2 (narrower): Every interval that overlaps the new one gets absorbed into it, widening its start and end.
+
+- Hint 3 (the approach): Three phases: append intervals that end before newInterval starts; then, while intervals start <= newInterval's end, merge them in with min(start) and max(end) and append the merged result; then append the rest.

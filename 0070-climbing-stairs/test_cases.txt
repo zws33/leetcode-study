@@ -1,0 +1,33 @@
+70. Climbing Stairs — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: n = 2 ---
+Input:
+  n = 2
+Output: 2
+
+--- Case 2: n = 3 ---
+Input:
+  n = 3
+Output: 3
+
+--- Case 3: n = 1 ---
+Input:
+  n = 1
+Output: 1
+
+--- Case 4: n = 5 ---
+Input:
+  n = 5
+Output: 8
+
+--- Case 5: n = 10 ---
+Input:
+  n = 10
+Output: 89
+
+--- Case 6: n = 45 ---
+Input:
+  n = 45
+Output: 1836311903

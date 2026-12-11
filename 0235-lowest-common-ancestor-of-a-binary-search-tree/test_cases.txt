@@ -1,0 +1,39 @@
+235. Lowest Common Ancestor of a Binary Search Tree — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Binary trees are written in level order with null for a missing child (LeetCode style), e.g. [1, null, 2] is a root 1 with right child 2. Trailing nulls are omitted.
+
+--- Case 1: split at root ---
+Input:
+  root = [6, 2, 8, 0, 4, 7, 9, null, null, 3, 5]
+  p = 2
+  q = 8
+Output: 6
+
+--- Case 2: ancestor is p ---
+Input:
+  root = [6, 2, 8, 0, 4, 7, 9, null, null, 3, 5]
+  p = 2
+  q = 4
+Output: 2
+
+--- Case 3: two nodes ---
+Input:
+  root = [2, 1]
+  p = 2
+  q = 1
+Output: 2
+
+--- Case 4: deep split ---
+Input:
+  root = [6, 2, 8, 0, 4, 7, 9, null, null, 3, 5]
+  p = 3
+  q = 5
+Output: 4
+
+--- Case 5: both on right ---
+Input:
+  root = [6, 2, 8, 0, 4, 7, 9, null, null, 3, 5]
+  p = 7
+  q = 9
+Output: 8

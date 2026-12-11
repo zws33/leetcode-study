@@ -1,0 +1,33 @@
+152. Maximum Product Subarray — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: basic ---
+Input:
+  nums = [2, 3, -2, 4]
+Output: 6
+
+--- Case 2: zero splits ---
+Input:
+  nums = [-2, 0, -1]
+Output: 0
+
+--- Case 3: two negatives ---
+Input:
+  nums = [-2, 3, -4]
+Output: 24
+
+--- Case 4: single negative ---
+Input:
+  nums = [-2]
+Output: -2
+
+--- Case 5: negative pair at the end ---
+Input:
+  nums = [2, -5, -2, -4, 3]
+Output: 24
+
+--- Case 6: zero then negatives ---
+Input:
+  nums = [0, -3, -2]
+Output: 6

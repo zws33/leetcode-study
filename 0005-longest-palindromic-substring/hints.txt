@@ -1,0 +1,7 @@
+5. Longest Palindromic Substring — hints
+
+- Hint 1 (general): Every palindrome has a centre. How many possible centres does a string of length n have?
+
+- Hint 2 (narrower): From a centre, expand outward while the characters on both sides match. Don't forget even-length palindromes, whose centre falls between two characters.
+
+- Hint 3 (the approach): For each index i, expand around (i, i) and around (i, i + 1), and keep the longest span found. That is O(n^2) time and O(1) space. (Manacher's algorithm is O(n) but rarely expected.)

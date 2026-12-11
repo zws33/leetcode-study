@@ -1,0 +1,39 @@
+76. Minimum Window Substring — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: basic ---
+Input:
+  s = "ADOBECODEBANC"
+  t = "ABC"
+Output: "BANC"
+
+--- Case 2: exact ---
+Input:
+  s = "a"
+  t = "a"
+Output: "a"
+
+--- Case 3: needs duplicates ---
+Input:
+  s = "a"
+  t = "aa"
+Output: ""
+
+--- Case 4: duplicates in t ---
+Input:
+  s = "aaflslflsldkalskaaa"
+  t = "aaa"
+Output: "aaa"
+
+--- Case 5: whole string ---
+Input:
+  s = "abc"
+  t = "cba"
+Output: "abc"
+
+--- Case 6: case sensitive ---
+Input:
+  s = "aAbB"
+  t = "AB"
+Output: "AbB"

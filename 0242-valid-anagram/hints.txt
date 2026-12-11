@@ -1,0 +1,7 @@
+242. Valid Anagram — hints
+
+- Hint 1 (general): Two strings are anagrams exactly when they have the same character counts.
+
+- Hint 2 (narrower): Sorting both strings works in O(n log n). Counting can be O(n).
+
+- Hint 3 (the approach): If the lengths differ, return false. Otherwise count characters in a 26-element array (or a map for Unicode), incrementing for s and decrementing for t, and check that every count ends at zero.

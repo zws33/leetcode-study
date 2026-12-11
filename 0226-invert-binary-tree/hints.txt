@@ -1,0 +1,7 @@
+226. Invert Binary Tree — hints
+
+- Hint 1 (general): Inverting a tree means inverting each of its subtrees as well.
+
+- Hint 2 (narrower): At each node, one operation is required. The question is just the order in which you visit the nodes.
+
+- Hint 3 (the approach): Recursively (or with a BFS queue) visit every node and swap its left and right children; inverting the children before or after the swap both work. Return the root.

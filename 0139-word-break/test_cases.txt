@@ -1,0 +1,39 @@
+139. Word Break — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: basic ---
+Input:
+  s = "leetcode"
+  wordDict = ["leet", "code"]
+Output: true
+
+--- Case 2: word reused ---
+Input:
+  s = "applepenapple"
+  wordDict = ["apple", "pen"]
+Output: true
+
+--- Case 3: dead end ---
+Input:
+  s = "catsandog"
+  wordDict = ["cats", "dog", "sand", "and", "cat"]
+Output: false
+
+--- Case 4: needs backtracking ---
+Input:
+  s = "aaaaaaab"
+  wordDict = ["a", "aa", "aaa"]
+Output: false
+
+--- Case 5: single word ---
+Input:
+  s = "a"
+  wordDict = ["a"]
+Output: true
+
+--- Case 6: greedy prefix fails ---
+Input:
+  s = "cars"
+  wordDict = ["car", "ca", "rs"]
+Output: true

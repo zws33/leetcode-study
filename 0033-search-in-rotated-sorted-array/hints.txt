@@ -1,0 +1,7 @@
+33. Search in Rotated Sorted Array — hints
+
+- Hint 1 (general): Binary search still applies, even though the array as a whole is not sorted.
+
+- Hint 2 (narrower): When you split at mid, at least one of the two halves is guaranteed to be sorted. You can tell which by comparing its endpoints.
+
+- Hint 3 (the approach): At each step, work out which half is sorted. If the target falls within that half's range, search there; otherwise search the other half.

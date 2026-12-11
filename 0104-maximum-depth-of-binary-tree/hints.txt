@@ -1,0 +1,7 @@
+104. Maximum Depth of Binary Tree — hints
+
+- Hint 1 (general): A tree's depth can be defined in terms of the depths of its subtrees.
+
+- Hint 2 (narrower): An empty tree has depth 0. Otherwise, how does a node's depth relate to its children's?
+
+- Hint 3 (the approach): Recursive DFS: depth(node) = 0 if node is null, else 1 + max(depth(left), depth(right)). Or BFS level by level and count the levels.

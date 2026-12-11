@@ -1,0 +1,7 @@
+1143. Longest Common Subsequence — hints
+
+- Hint 1 (general): Compare the strings from their ends (or starts) and think about what happens when the current characters match and when they don't.
+
+- Hint 2 (narrower): Your state is a pair of positions (i, j), one in each string. That suggests a 2-D table.
+
+- Hint 3 (the approach): dp[i][j] = LCS of text1[i:] and text2[j:]. If the characters match, it is 1 + dp[i+1][j+1]; otherwise max(dp[i+1][j], dp[i][j+1]). Fill the table from the bottom-right.

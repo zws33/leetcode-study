@@ -1,0 +1,7 @@
+261. Graph Valid Tree — hints
+
+- Hint 1 (general): Write down the precise definition of a tree in graph terms.
+
+- Hint 2 (narrower): A tree on n nodes is connected and acyclic, which is equivalent to: exactly n - 1 edges and connected.
+
+- Hint 3 (the approach): Check edges.length == n - 1, then use union-find (or a BFS/DFS from node 0) to confirm that every node ends up in one component. With union-find you can also detect a cycle when an edge joins two nodes that already share a root.

@@ -1,0 +1,7 @@
+371. Sum of Two Integers — hints
+
+- Hint 1 (general): Think about how you add two binary numbers by hand: each column gives a sum bit and possibly a carry.
+
+- Hint 2 (narrower): One bitwise operator gives the sum of two bits ignoring the carry, and another tells you exactly where carries occur.
+
+- Hint 3 (the approach): Repeat until there is no carry: the partial sum is a XOR b and the carry is (a AND b) shifted left by one. In Python, mask to 32 bits to handle negative numbers, then convert back to a signed value.

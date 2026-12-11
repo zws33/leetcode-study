@@ -1,0 +1,29 @@
+143. Reorder List — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Linked lists are written as arrays of node values in order, e.g. [1, 2, 3] is 1 -> 2 -> 3 and [] is an empty list.
+
+--- Case 1: even length ---
+Input:
+  head = [1, 2, 3, 4]
+Output: [1, 4, 2, 3]
+
+--- Case 2: odd length ---
+Input:
+  head = [1, 2, 3, 4, 5]
+Output: [1, 5, 2, 4, 3]
+
+--- Case 3: single ---
+Input:
+  head = [1]
+Output: [1]
+
+--- Case 4: two ---
+Input:
+  head = [1, 2]
+Output: [1, 2]
+
+--- Case 5: six ---
+Input:
+  head = [1, 2, 3, 4, 5, 6]
+Output: [1, 6, 2, 5, 3, 4]

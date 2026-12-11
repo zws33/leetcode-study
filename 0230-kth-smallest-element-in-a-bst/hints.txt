@@ -1,0 +1,7 @@
+230. Kth Smallest Element in a BST — hints
+
+- Hint 1 (general): A traversal that visits the nodes of a BST in sorted order does most of the work.
+
+- Hint 2 (narrower): You don't need to collect every value. Stop as soon as you have counted k.
+
+- Hint 3 (the approach): Inorder traversal (iterative with a stack is easiest to stop early): push left children, pop, decrement k, return when k hits 0, then move to the right child.

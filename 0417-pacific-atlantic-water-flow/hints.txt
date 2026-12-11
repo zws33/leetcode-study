@@ -1,0 +1,7 @@
+417. Pacific Atlantic Water Flow — hints
+
+- Hint 1 (general): Simulating water flowing downhill from every cell is expensive and repeats work. Try reversing the direction you search.
+
+- Hint 2 (narrower): Start from the ocean edges and walk uphill (to neighbours of equal or greater height). That finds every cell that can drain into that ocean.
+
+- Hint 3 (the approach): Run one BFS/DFS from all Pacific-edge cells and another from all Atlantic-edge cells, each moving only to neighbours with height >= the current cell. Return the cells reached by both searches.

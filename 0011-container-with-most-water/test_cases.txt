@@ -1,0 +1,28 @@
+11. Container With Most Water — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: basic ---
+Input:
+  height = [1, 8, 6, 2, 5, 4, 8, 3, 7]
+Output: 49
+
+--- Case 2: two lines ---
+Input:
+  height = [1, 1]
+Output: 1
+
+--- Case 3: tall lines in the middle ---
+Input:
+  height = [1, 2, 100, 100, 2, 1]
+Output: 100
+
+--- Case 4: increasing ---
+Input:
+  height = [1, 2, 3, 4, 5]
+Output: 6
+
+--- Case 5: zeros ---
+Input:
+  height = [0, 0, 0]
+Output: 0

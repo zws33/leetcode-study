@@ -1,0 +1,7 @@
+212. Word Search II — hints
+
+- Hint 1 (general): Running Word Search separately for every word repeats a huge amount of work across words that share prefixes.
+
+- Hint 2 (narrower): Search the board once, and prune a path as soon as its letters stop being a prefix of any word. Which data structure answers 'is this a prefix of some word?' while you walk?
+
+- Hint 3 (the approach): Insert all words into a trie (store the full word at its end node). DFS from every cell, moving down the trie alongside the board path and marking cells visited. When you reach a node holding a word, record it and clear it to avoid duplicates. Prune trie nodes that become empty to speed things up.

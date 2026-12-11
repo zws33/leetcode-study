@@ -1,0 +1,7 @@
+198. House Robber — hints
+
+- Hint 1 (general): At each house you make a binary choice, and that choice limits only the next house.
+
+- Hint 2 (narrower): The best total up to house i is either the best total up to i - 1 (skip house i) or something involving house i plus an earlier best.
+
+- Hint 3 (the approach): dp[i] = max(dp[i-1], dp[i-2] + nums[i]). You only need two rolling variables.

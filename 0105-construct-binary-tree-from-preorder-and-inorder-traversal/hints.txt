@@ -1,0 +1,7 @@
+105. Construct Binary Tree from Preorder and Inorder Traversal — hints
+
+- Hint 1 (general): Preorder tells you which value is the root. What does inorder tell you about that root?
+
+- Hint 2 (narrower): Once you find the root in inorder, everything to its left is the left subtree and everything to its right is the right subtree. The sizes of those parts tell you how to split preorder.
+
+- Hint 3 (the approach): Build a value -> index map for inorder. Recurse with index bounds: take the next preorder value as the root, find its inorder index, build the left subtree from the left part of inorder, then the right subtree from the right part, advancing a shared preorder pointer.

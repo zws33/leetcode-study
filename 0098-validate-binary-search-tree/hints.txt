@@ -1,0 +1,7 @@
+98. Validate Binary Search Tree — hints
+
+- Hint 1 (general): Checking each node only against its direct children isn't enough. Look at the 'grandchild violates root' case.
+
+- Hint 2 (narrower): Every node has to fit within an allowed range that its ancestors impose. Alternatively, think about which traversal visits a BST's values in sorted order.
+
+- Hint 3 (the approach): DFS passing (low, high) bounds: the root has (-inf, +inf); the left child inherits (low, node.val) and the right child (node.val, high), and each node must satisfy low < val < high. Equivalently, do an inorder traversal and check that the values are strictly increasing.

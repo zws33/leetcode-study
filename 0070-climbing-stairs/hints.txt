@@ -1,0 +1,7 @@
+70. Climbing Stairs — hints
+
+- Hint 1 (general): Consider the very last move you make to reach step n.
+
+- Hint 2 (narrower): You arrived at step n from either step n - 1 or step n - 2, so the count of ways to reach n depends on those two counts.
+
+- Hint 3 (the approach): ways(n) = ways(n - 1) + ways(n - 2), with ways(0) = ways(1) = 1. Iterate bottom-up keeping only the last two values (the Fibonacci pattern).

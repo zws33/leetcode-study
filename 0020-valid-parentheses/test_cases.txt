@@ -1,0 +1,38 @@
+20. Valid Parentheses — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: simple ---
+Input:
+  s = "()"
+Output: true
+
+--- Case 2: sequence ---
+Input:
+  s = "()[]{}"
+Output: true
+
+--- Case 3: mismatch ---
+Input:
+  s = "(]"
+Output: false
+
+--- Case 4: nested ---
+Input:
+  s = "([]{})"
+Output: true
+
+--- Case 5: wrong order ---
+Input:
+  s = "([)]"
+Output: false
+
+--- Case 6: unclosed ---
+Input:
+  s = "(("
+Output: false
+
+--- Case 7: leading close ---
+Input:
+  s = "]"
+Output: false

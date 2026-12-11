@@ -1,0 +1,28 @@
+212. Word Search II — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+The words may be returned in any order.
+
+--- Case 1: example ---
+Input:
+  board = [["o", "a", "a", "n"], ["e", "t", "a", "e"], ["i", "h", "k", "r"], ["i", "f", "l", "v"]]
+  words = ["oath", "pea", "eat", "rain"]
+Output: ["oath", "eat"]
+
+--- Case 2: none found ---
+Input:
+  board = [["a", "b"], ["c", "d"]]
+  words = ["abcb"]
+Output: []
+
+--- Case 3: single cell ---
+Input:
+  board = [["a"]]
+  words = ["a", "aa"]
+Output: ["a"]
+
+--- Case 4: shared prefixes ---
+Input:
+  board = [["a", "b"], ["c", "d"]]
+  words = ["ab", "abd", "abdc", "ac", "ad"]
+Output: ["ab", "abd", "abdc", "ac"]

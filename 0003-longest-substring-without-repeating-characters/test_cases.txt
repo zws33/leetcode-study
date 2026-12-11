@@ -1,0 +1,38 @@
+3. Longest Substring Without Repeating Characters — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: basic ---
+Input:
+  s = "abcabcbb"
+Output: 3
+
+--- Case 2: all same ---
+Input:
+  s = "bbbbb"
+Output: 1
+
+--- Case 3: answer is not a prefix ---
+Input:
+  s = "pwwkew"
+Output: 3
+
+--- Case 4: empty ---
+Input:
+  s = ""
+Output: 0
+
+--- Case 5: space counts ---
+Input:
+  s = " "
+Output: 1
+
+--- Case 6: repeat far back ---
+Input:
+  s = "abba"
+Output: 2
+
+--- Case 7: all unique ---
+Input:
+  s = "dvdf"
+Output: 3

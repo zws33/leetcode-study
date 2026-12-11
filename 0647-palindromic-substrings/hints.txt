@@ -1,0 +1,7 @@
+647. Palindromic Substrings — hints
+
+- Hint 1 (general): Counting every substring and checking each one is O(n^3). The way you find the longest palindrome suggests a faster way to count them all.
+
+- Hint 2 (narrower): Each palindrome is found by expanding outward from exactly one centre, and every successful expansion step is one more palindrome.
+
+- Hint 3 (the approach): For each of the 2n - 1 centres (each character, and each gap between neighbours), expand while s[l] == s[r], adding 1 to the count per step. O(n^2) time, O(1) space.

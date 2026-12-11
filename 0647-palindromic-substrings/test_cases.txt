@@ -1,0 +1,28 @@
+647. Palindromic Substrings — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: all distinct ---
+Input:
+  s = "abc"
+Output: 3
+
+--- Case 2: all same ---
+Input:
+  s = "aaa"
+Output: 6
+
+--- Case 3: single ---
+Input:
+  s = "a"
+Output: 1
+
+--- Case 4: mixed ---
+Input:
+  s = "abba"
+Output: 6
+
+--- Case 5: odd centre ---
+Input:
+  s = "aba"
+Output: 4

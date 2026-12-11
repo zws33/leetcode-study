@@ -1,0 +1,7 @@
+424. Longest Repeating Character Replacement — hints
+
+- Hint 1 (general): For a given substring, how many changes does it need to become a single repeated letter?
+
+- Hint 2 (narrower): A window is valid when (window length - count of its most frequent letter) <= k. Can you slide a window while keeping that true?
+
+- Hint 3 (the approach): Sliding window with a 26-letter count array and a running maxFreq. Extend right; while (window length - maxFreq) > k, decrement the count at left and move left forward. Track the best window length. (maxFreq never needs to decrease for the answer to stay correct.)

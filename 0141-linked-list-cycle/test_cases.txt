@@ -1,0 +1,40 @@
+141. Linked List Cycle — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Linked lists are written as arrays of node values in order, e.g. [1, 2, 3] is 1 -> 2 -> 3 and [] is an empty list.
+
+--- Case 1: cycle to index 1 ---
+Input:
+  head = [3, 2, 0, -4]
+  pos = 1
+Output: true
+
+--- Case 2: two-node cycle ---
+Input:
+  head = [1, 2]
+  pos = 0
+Output: true
+
+--- Case 3: no cycle ---
+Input:
+  head = [1]
+  pos = -1
+Output: false
+
+--- Case 4: empty ---
+Input:
+  head = []
+  pos = -1
+Output: false
+
+--- Case 5: self loop ---
+Input:
+  head = [1]
+  pos = 0
+Output: true
+
+--- Case 6: long, no cycle ---
+Input:
+  head = [1, 2, 3, 4, 5, 6]
+  pos = -1
+Output: false

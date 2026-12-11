@@ -1,0 +1,28 @@
+295. Find Median from Data Stream — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Design problems are written as two parallel arrays: `operations` holds the method names (the first one is the constructor) and `arguments` holds each call's arguments. `Output` holds each call's return value, with null for the constructor and void methods.
+
+--- Case 1: example ---
+Input:
+  operations = ["MedianFinder", "addNum", "addNum", "findMedian", "addNum", "findMedian"]
+  arguments = [[], [1], [2], [], [3], []]
+Output: [null, null, null, 1.5, null, 2.0]
+
+--- Case 2: single ---
+Input:
+  operations = ["MedianFinder", "addNum", "findMedian"]
+  arguments = [[], [5], []]
+Output: [null, null, 5.0]
+
+--- Case 3: descending input ---
+Input:
+  operations = ["MedianFinder", "addNum", "addNum", "addNum", "addNum", "findMedian"]
+  arguments = [[], [10], [5], [3], [1], []]
+Output: [null, null, null, null, null, 4.0]
+
+--- Case 4: negatives ---
+Input:
+  operations = ["MedianFinder", "addNum", "findMedian", "addNum", "findMedian", "addNum", "findMedian"]
+  arguments = [[], [-1], [], [-2], [], [-3], []]
+Output: [null, null, -1.0, null, -1.5, null, -2.0]

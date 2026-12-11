@@ -1,0 +1,7 @@
+268. Missing Number — hints
+
+- Hint 1 (general): You know exactly which numbers should be present. How can you tell what is absent without sorting or a set?
+
+- Hint 2 (narrower): There is a closed form for the sum of 0..n. There is also a bitwise operation under which a value cancels itself.
+
+- Hint 3 (the approach): Either subtract the array's sum from n(n+1)/2, or XOR every index 0..n together with every value. Everything cancels in pairs except the missing number.

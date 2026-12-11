@@ -1,0 +1,7 @@
+295. Find Median from Data Stream — hints
+
+- Hint 1 (general): Keeping the whole list sorted makes findMedian cheap but addNum expensive. Look for a structure that balances the two.
+
+- Hint 2 (narrower): The median only depends on the largest value of the lower half and the smallest value of the upper half.
+
+- Hint 3 (the approach): Use two heaps: a max-heap for the lower half and a min-heap for the upper half. On each add, push into one heap and move a value across so that every lower value <= every upper value and the sizes differ by at most one. The median comes from the heap tops.

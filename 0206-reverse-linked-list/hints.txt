@@ -1,0 +1,7 @@
+206. Reverse Linked List — hints
+
+- Hint 1 (general): Changing one node's `next` pointer breaks your link to the rest of the list, so be careful about what you save first.
+
+- Hint 2 (narrower): Walk the list once and make each node point back to the node before it. You need to keep track of the previous node and the next one.
+
+- Hint 3 (the approach): Iterative three-pointer approach: prev = null, curr = head. Loop: save next = curr.next, set curr.next = prev, then advance prev = curr and curr = next. Return prev.

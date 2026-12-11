@@ -1,0 +1,28 @@
+73. Set Matrix Zeroes — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: center zero ---
+Input:
+  matrix = [[1, 1, 1], [1, 0, 1], [1, 1, 1]]
+Output: [[1, 0, 1], [0, 0, 0], [1, 0, 1]]
+
+--- Case 2: zeros on the edge ---
+Input:
+  matrix = [[0, 1, 2, 0], [3, 4, 5, 2], [1, 3, 1, 5]]
+Output: [[0, 0, 0, 0], [0, 4, 5, 0], [0, 3, 1, 0]]
+
+--- Case 3: no zeros ---
+Input:
+  matrix = [[1, 2], [3, 4]]
+Output: [[1, 2], [3, 4]]
+
+--- Case 4: single zero ---
+Input:
+  matrix = [[0]]
+Output: [[0]]
+
+--- Case 5: zero in first column only ---
+Input:
+  matrix = [[1, 2], [0, 3], [4, 5]]
+Output: [[0, 2], [0, 0], [0, 5]]

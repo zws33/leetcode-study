@@ -1,0 +1,7 @@
+48. Rotate Image — hints
+
+- Hint 1 (general): Work out where element (r, c) ends up after a clockwise rotation.
+
+- Hint 2 (narrower): A rotation can be broken into two simpler in-place operations, each just a series of swaps.
+
+- Hint 3 (the approach): Transpose the matrix (swap matrix[r][c] with matrix[c][r] for c > r), then reverse each row. Alternatively, rotate four cells at a time, ring by ring.

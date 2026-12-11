@@ -1,0 +1,7 @@
+323. Number of Connected Components in an Undirected Graph — hints
+
+- Hint 1 (general): Start by assuming every node is its own component, then think about what each edge can change.
+
+- Hint 2 (narrower): An edge between two nodes in different components merges them, reducing the count by one. You need a fast way to tell whether two nodes are already in the same component.
+
+- Hint 3 (the approach): Union-find with path compression (and union by rank or size): start with count = n and decrement each time a union actually merges two different roots. A DFS/BFS that counts how many times you launch a traversal from an unvisited node also works.

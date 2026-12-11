@@ -1,0 +1,38 @@
+91. Decode Ways — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: two ways ---
+Input:
+  s = "12"
+Output: 2
+
+--- Case 2: three ways ---
+Input:
+  s = "226"
+Output: 3
+
+--- Case 3: leading zero ---
+Input:
+  s = "06"
+Output: 0
+
+--- Case 4: valid zero ---
+Input:
+  s = "10"
+Output: 1
+
+--- Case 5: invalid zero ---
+Input:
+  s = "100"
+Output: 0
+
+--- Case 6: longer ---
+Input:
+  s = "11106"
+Output: 2
+
+--- Case 7: 27 is not a letter ---
+Input:
+  s = "27"
+Output: 1

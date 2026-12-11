@@ -1,0 +1,29 @@
+104. Maximum Depth of Binary Tree — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Binary trees are written in level order with null for a missing child (LeetCode style), e.g. [1, null, 2] is a root 1 with right child 2. Trailing nulls are omitted.
+
+--- Case 1: basic ---
+Input:
+  root = [3, 9, 20, null, null, 15, 7]
+Output: 3
+
+--- Case 2: right-leaning ---
+Input:
+  root = [1, null, 2]
+Output: 2
+
+--- Case 3: empty ---
+Input:
+  root = []
+Output: 0
+
+--- Case 4: single ---
+Input:
+  root = [0]
+Output: 1
+
+--- Case 5: lopsided ---
+Input:
+  root = [1, 2, null, 3, null, 4]
+Output: 4

@@ -1,0 +1,7 @@
+121. Best Time to Buy and Sell Stock — hints
+
+- Hint 1 (general): The sell day must come after the buy day. Think about what you need to remember about the past as you walk forward through the days.
+
+- Hint 2 (narrower): If you decide to sell today, the best possible buy day is the cheapest day so far.
+
+- Hint 3 (the approach): Single pass: keep the running minimum price and, on each day, update the best profit with today's price minus that running minimum.

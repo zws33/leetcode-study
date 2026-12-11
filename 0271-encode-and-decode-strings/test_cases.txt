@@ -1,0 +1,29 @@
+271. Encode and Decode Strings — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Each case checks the round trip: decode(encode(strs)) must equal the output. The encoded form is up to you.
+
+--- Case 1: basic ---
+Input:
+  strs = ["lint", "code", "love", "you"]
+Output: ["lint", "code", "love", "you"]
+
+--- Case 2: empty list ---
+Input:
+  strs = []
+Output: []
+
+--- Case 3: one empty string ---
+Input:
+  strs = [""]
+Output: [""]
+
+--- Case 4: delimiter-like characters ---
+Input:
+  strs = ["a#b", "4#xyz", "#", ""]
+Output: ["a#b", "4#xyz", "#", ""]
+
+--- Case 5: digits and spaces ---
+Input:
+  strs = ["12", " ", "3 4"]
+Output: ["12", " ", "3 4"]

@@ -1,0 +1,28 @@
+55. Jump Game — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: reachable ---
+Input:
+  nums = [2, 3, 1, 1, 4]
+Output: true
+
+--- Case 2: stuck on zero ---
+Input:
+  nums = [3, 2, 1, 0, 4]
+Output: false
+
+--- Case 3: single ---
+Input:
+  nums = [0]
+Output: true
+
+--- Case 4: zero at start ---
+Input:
+  nums = [0, 1]
+Output: false
+
+--- Case 5: jump over zero ---
+Input:
+  nums = [2, 0, 0]
+Output: true

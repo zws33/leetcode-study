@@ -1,0 +1,7 @@
+269. Alien Dictionary — hints
+
+- Hint 1 (general): Each adjacent pair of words tells you something about the alphabet, but only at one specific position.
+
+- Hint 2 (narrower): Compare adjacent words character by character. The first difference gives an edge 'letter A comes before letter B'. Watch for the case where a longer word comes before its own prefix.
+
+- Hint 3 (the approach): Build a directed graph over all letters from the first differing character of each adjacent pair, then topologically sort it (Kahn's algorithm or DFS). If the sort can't include every letter, there is a cycle, so return "".

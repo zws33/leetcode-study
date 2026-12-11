@@ -1,0 +1,33 @@
+125. Valid Palindrome — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: phrase ---
+Input:
+  s = "A man, a plan, a canal: Panama"
+Output: true
+
+--- Case 2: not palindrome ---
+Input:
+  s = "race a car"
+Output: false
+
+--- Case 3: only spaces ---
+Input:
+  s = " "
+Output: true
+
+--- Case 4: digits matter ---
+Input:
+  s = "0P"
+Output: false
+
+--- Case 5: punctuation only ---
+Input:
+  s = ".,"
+Output: true
+
+--- Case 6: mixed case ---
+Input:
+  s = "No 'x' in Nixon"
+Output: true

@@ -1,0 +1,7 @@
+15. 3Sum — hints
+
+- Hint 1 (general): Fix one element and you are left with a problem you have seen before.
+
+- Hint 2 (narrower): Sorting the array first makes both finding pairs and skipping duplicates much easier.
+
+- Hint 3 (the approach): Sort, then for each index i (skipping repeated values of nums[i]), run two pointers on the rest of the array to find pairs summing to -nums[i]. Move the pointers past duplicates after each match.

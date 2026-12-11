@@ -1,0 +1,7 @@
+211. Design Add and Search Words Data Structure — hints
+
+- Hint 1 (general): Without wildcards this would be exactly the Trie problem.
+
+- Hint 2 (narrower): A '.' means trying every child at that level, which suggests a recursive search.
+
+- Hint 3 (the approach): Store words in a trie. Search with DFS(node, i): if i == word.length return node.isEnd; if word[i] is '.', try DFS on every child with i + 1; otherwise follow that one child if it exists.

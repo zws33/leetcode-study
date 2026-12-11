@@ -1,0 +1,7 @@
+102. Binary Tree Level Order Traversal — hints
+
+- Hint 1 (general): Visiting nodes in order of their distance from the root is a well-known traversal.
+
+- Hint 2 (narrower): A queue gives you breadth-first order. The extra difficulty is knowing where one level ends and the next begins.
+
+- Hint 3 (the approach): BFS with a queue: while it is non-empty, record its current size, pop exactly that many nodes into one level array (enqueuing their children), and push the array onto the result.

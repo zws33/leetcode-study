@@ -1,0 +1,7 @@
+139. Word Break — hints
+
+- Hint 1 (general): Trying every split recursively works, but you keep asking the same question about the same suffix (or prefix).
+
+- Hint 2 (narrower): Ask: can the prefix s[0:i] be segmented? The answer for i depends on answers for smaller prefixes.
+
+- Hint 3 (the approach): dp[0] = true; dp[i] is true if some j < i has dp[j] true and s[j:i] in the dictionary (use a set). Return dp[n].

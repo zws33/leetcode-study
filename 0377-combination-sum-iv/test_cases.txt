@@ -1,0 +1,33 @@
+377. Combination Sum IV — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: basic ---
+Input:
+  nums = [1, 2, 3]
+  target = 4
+Output: 7
+
+--- Case 2: impossible ---
+Input:
+  nums = [9]
+  target = 3
+Output: 0
+
+--- Case 3: single coin ---
+Input:
+  nums = [2]
+  target = 6
+Output: 1
+
+--- Case 4: two values ---
+Input:
+  nums = [1, 2]
+  target = 5
+Output: 8
+
+--- Case 5: larger ---
+Input:
+  nums = [2, 3, 5]
+  target = 10
+Output: 14

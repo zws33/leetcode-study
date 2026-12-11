@@ -1,0 +1,7 @@
+153. Find Minimum in Rotated Sorted Array — hints
+
+- Hint 1 (general): O(log n) on a mostly sorted array is asking for binary search. What property can you test at the midpoint?
+
+- Hint 2 (narrower): Compare the middle element with the right end. The result tells you which half is properly sorted and which half contains the drop.
+
+- Hint 3 (the approach): Binary search with lo/hi: if nums[mid] > nums[hi], the minimum is strictly right of mid; otherwise it is at mid or to its left. Narrow until lo == hi.

@@ -1,0 +1,7 @@
+56. Merge Intervals — hints
+
+- Hint 1 (general): Overlaps are hard to find when the intervals are in arbitrary order.
+
+- Hint 2 (narrower): Once the intervals are sorted by start, any interval that overlaps the current merged block must come right after it.
+
+- Hint 3 (the approach): Sort by start. Walk the list keeping the last merged interval: if the next interval's start <= the last one's end, extend that end to the max of the two ends; otherwise push it as a new interval.

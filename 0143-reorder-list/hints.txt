@@ -1,0 +1,7 @@
+143. Reorder List — hints
+
+- Hint 1 (general): The result alternates between nodes from the front and nodes from the back, and you can't walk a singly linked list backwards.
+
+- Hint 2 (narrower): Split the problem into simpler list operations you already know.
+
+- Hint 3 (the approach): Find the middle with slow/fast pointers, reverse the second half in place, then interleave the two halves node by node. Remember to cut the first half off from the second.

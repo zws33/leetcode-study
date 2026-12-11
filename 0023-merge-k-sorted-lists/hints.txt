@@ -1,0 +1,7 @@
+23. Merge k Sorted Lists — hints
+
+- Hint 1 (general): You already know how to merge two sorted lists. Merging them one at a time works, but it costs O(kN).
+
+- Hint 2 (narrower): At every step you need the smallest current head among the k lists. Which data structure gives you the minimum quickly?
+
+- Hint 3 (the approach): Push each non-empty head into a min-heap keyed by value. Repeatedly pop the smallest, append it to the result, and push its next node if there is one: O(N log k). (Divide and conquer, merging lists in pairs, reaches the same bound.)

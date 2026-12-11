@@ -1,0 +1,7 @@
+20. Valid Parentheses — hints
+
+- Hint 1 (general): The most recently opened bracket must be the first one closed.
+
+- Hint 2 (narrower): Last-in, first-out behaviour suggests a particular data structure.
+
+- Hint 3 (the approach): Push opening brackets onto a stack. For a closing bracket, the stack must be non-empty and its top must be the matching opener; pop it. The string is valid if the stack is empty at the end.

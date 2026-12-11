@@ -1,0 +1,7 @@
+435. Non-overlapping Intervals — hints
+
+- Hint 1 (general): Flip the question: what is the largest number of intervals you can keep?
+
+- Hint 2 (narrower): This is the classic activity-selection problem. Among the intervals that fit, which one should you keep to leave the most room for the rest?
+
+- Hint 3 (the approach): Sort by end time. Greedily keep an interval whenever its start >= the end of the last kept interval. The answer is the total minus the number kept.

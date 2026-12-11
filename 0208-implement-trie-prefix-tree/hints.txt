@@ -1,0 +1,7 @@
+208. Implement Trie (Prefix Tree) — hints
+
+- Hint 1 (general): Words that share a prefix should share storage for that prefix.
+
+- Hint 2 (narrower): Each node represents a prefix and has up to 26 children. A plain prefix check and an exact-word check differ in one piece of per-node information.
+
+- Hint 3 (the approach): Node = { children: map/array of 26, isEnd: boolean }. insert walks or creates a child per character and sets isEnd at the last node. Both search and startsWith walk the characters and fail on a missing child; search additionally requires isEnd at the final node.

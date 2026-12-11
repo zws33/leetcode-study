@@ -1,0 +1,22 @@
+208. Implement Trie (Prefix Tree) — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Design problems are written as two parallel arrays: `operations` holds the method names (the first one is the constructor) and `arguments` holds each call's arguments. `Output` holds each call's return value, with null for the constructor and void methods.
+
+--- Case 1: example ---
+Input:
+  operations = ["Trie", "insert", "search", "search", "startsWith", "insert", "search"]
+  arguments = [[], ["apple"], ["apple"], ["app"], ["app"], ["app"], ["app"]]
+Output: [null, null, true, false, true, null, true]
+
+--- Case 2: prefix longer than word ---
+Input:
+  operations = ["Trie", "insert", "startsWith", "search"]
+  arguments = [[], ["a"], ["ab"], ["a"]]
+Output: [null, null, false, true]
+
+--- Case 3: shared prefixes ---
+Input:
+  operations = ["Trie", "insert", "insert", "search", "search", "startsWith", "startsWith"]
+  arguments = [[], ["car"], ["cart"], ["ca"], ["cart"], ["carts"], ["c"]]
+Output: [null, null, null, false, true, false, true]

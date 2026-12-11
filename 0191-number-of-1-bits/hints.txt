@@ -1,0 +1,7 @@
+191. Number of 1 Bits — hints
+
+- Hint 1 (general): You can inspect the lowest bit of a number and then discard it.
+
+- Hint 2 (narrower): Checking all 32 positions works, but there is a trick that removes one set bit per step.
+
+- Hint 3 (the approach): n AND (n - 1) clears the lowest set bit. Count how many times you can apply it before n reaches 0. Checking n AND 1 and shifting right also works.

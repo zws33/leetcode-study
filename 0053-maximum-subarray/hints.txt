@@ -1,0 +1,7 @@
+53. Maximum Subarray — hints
+
+- Hint 1 (general): Think about the best subarray that ends exactly at index i, and how it relates to the best one ending at i - 1.
+
+- Hint 2 (narrower): A running sum that has gone negative can only hurt whatever comes after it.
+
+- Hint 3 (the approach): Kadane's algorithm: at each element, the best sum ending here is the larger of the element alone and the element plus the best sum ending at the previous index. Track the global maximum.

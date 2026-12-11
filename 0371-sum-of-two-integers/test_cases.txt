@@ -1,0 +1,39 @@
+371. Sum of Two Integers — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: small positives ---
+Input:
+  a = 1
+  b = 2
+Output: 3
+
+--- Case 2: carry chain ---
+Input:
+  a = 2
+  b = 3
+Output: 5
+
+--- Case 3: negative and positive ---
+Input:
+  a = -2
+  b = 3
+Output: 1
+
+--- Case 4: both negative ---
+Input:
+  a = -5
+  b = -7
+Output: -12
+
+--- Case 5: opposites ---
+Input:
+  a = 1000
+  b = -1000
+Output: 0
+
+--- Case 6: zero ---
+Input:
+  a = 0
+  b = -9
+Output: -9

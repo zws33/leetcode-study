@@ -1,0 +1,7 @@
+217. Contains Duplicate — hints
+
+- Hint 1 (general): What is the cheapest way to answer "have I seen this before?"
+
+- Hint 2 (narrower): Sorting puts equal values next to each other, but there is a way to skip the O(n log n) sort.
+
+- Hint 3 (the approach): Iterate once, adding each value to a hash set. If a value is already in the set, return true. Otherwise return false at the end.

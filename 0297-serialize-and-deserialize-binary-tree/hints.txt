@@ -1,0 +1,7 @@
+297. Serialize and Deserialize Binary Tree — hints
+
+- Hint 1 (general): A single traversal order doesn't determine a tree unless you also record where the children are missing.
+
+- Hint 2 (narrower): Write out a traversal that includes an explicit marker for every null child. Then think about how to read that sequence back.
+
+- Hint 3 (the approach): Preorder DFS emitting values with a null marker such as '#', joined by commas. To deserialize, split into tokens and recursively consume them in the same preorder: a '#' returns null; otherwise build the node, then its left subtree, then its right. (Level-order BFS with markers also works.)

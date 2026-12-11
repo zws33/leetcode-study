@@ -1,0 +1,7 @@
+1. Two Sum — hints
+
+- Hint 1 (general): The brute-force check of every pair works, but it repeats a lot of work. What question are you asking each time you look at a number?
+
+- Hint 2 (narrower): For each number you know exactly what partner it needs. If you could check instantly whether that partner has already appeared, a single pass would be enough.
+
+- Hint 3 (the approach): Make one pass, keeping a hash map from each value seen so far to its index. For each element, look up target minus the element in the map before adding the element itself.

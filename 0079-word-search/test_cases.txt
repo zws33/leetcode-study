@@ -1,0 +1,39 @@
+79. Word Search — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: found ---
+Input:
+  board = [["A", "B", "C", "E"], ["S", "F", "C", "S"], ["A", "D", "E", "E"]]
+  word = "ABCCED"
+Output: true
+
+--- Case 2: found short ---
+Input:
+  board = [["A", "B", "C", "E"], ["S", "F", "C", "S"], ["A", "D", "E", "E"]]
+  word = "SEE"
+Output: true
+
+--- Case 3: would reuse a cell ---
+Input:
+  board = [["A", "B", "C", "E"], ["S", "F", "C", "S"], ["A", "D", "E", "E"]]
+  word = "ABCB"
+Output: false
+
+--- Case 4: single cell ---
+Input:
+  board = [["a"]]
+  word = "a"
+Output: true
+
+--- Case 5: needs backtracking ---
+Input:
+  board = [["C", "A", "A"], ["A", "A", "A"], ["B", "C", "D"]]
+  word = "AAB"
+Output: true
+
+--- Case 6: word longer than board ---
+Input:
+  board = [["a", "b"]]
+  word = "abc"
+Output: false

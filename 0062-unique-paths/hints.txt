@@ -1,0 +1,7 @@
+62. Unique Paths — hints
+
+- Hint 1 (general): Every path reaches a cell from exactly one of two neighbours.
+
+- Hint 2 (narrower): The number of paths into a cell is the sum of the paths into the cell above it and the cell to its left.
+
+- Hint 3 (the approach): dp[r][c] = dp[r-1][c] + dp[r][c-1], with the first row and column all 1. A single row of length n, updated in place, is enough. (Or count the arrangements of (m-1) downs and (n-1) rights combinatorially.)

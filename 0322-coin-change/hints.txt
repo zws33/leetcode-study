@@ -1,0 +1,7 @@
+322. Coin Change — hints
+
+- Hint 1 (general): Grabbing the largest coin first does not always give the minimum. Look for overlapping subproblems.
+
+- Hint 2 (narrower): The best answer for amount a depends on the best answers for a - c, for every coin c.
+
+- Hint 3 (the approach): Bottom-up DP: dp[0] = 0 and dp[a] = min over coins c <= a of dp[a - c] + 1, starting every other entry at infinity. Return dp[amount], or -1 if it is still infinity.

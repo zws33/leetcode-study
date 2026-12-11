@@ -1,0 +1,33 @@
+300. Longest Increasing Subsequence — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: basic ---
+Input:
+  nums = [10, 9, 2, 5, 3, 7, 101, 18]
+Output: 4
+
+--- Case 2: dip in the middle ---
+Input:
+  nums = [0, 1, 0, 3, 2, 3]
+Output: 4
+
+--- Case 3: all equal ---
+Input:
+  nums = [7, 7, 7, 7, 7, 7, 7]
+Output: 1
+
+--- Case 4: single ---
+Input:
+  nums = [5]
+Output: 1
+
+--- Case 5: strictly decreasing ---
+Input:
+  nums = [5, 4, 3, 2, 1]
+Output: 1
+
+--- Case 6: already sorted ---
+Input:
+  nums = [1, 2, 3, 4, 5]
+Output: 5

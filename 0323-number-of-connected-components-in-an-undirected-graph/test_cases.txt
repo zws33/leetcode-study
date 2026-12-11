@@ -1,0 +1,33 @@
+323. Number of Connected Components in an Undirected Graph — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: two components ---
+Input:
+  n = 5
+  edges = [[0, 1], [1, 2], [3, 4]]
+Output: 2
+
+--- Case 2: one component ---
+Input:
+  n = 5
+  edges = [[0, 1], [1, 2], [2, 3], [3, 4]]
+Output: 1
+
+--- Case 3: no edges ---
+Input:
+  n = 3
+  edges = []
+Output: 3
+
+--- Case 4: cycle ---
+Input:
+  n = 4
+  edges = [[0, 1], [1, 2], [2, 0]]
+Output: 2
+
+--- Case 5: isolated node ---
+Input:
+  n = 6
+  edges = [[0, 1], [2, 3], [3, 4]]
+Output: 3

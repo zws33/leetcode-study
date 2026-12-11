@@ -1,0 +1,7 @@
+572. Subtree of Another Tree — hints
+
+- Hint 1 (general): You already know how to check whether two trees are identical.
+
+- Hint 2 (narrower): Every node of root is a possible starting point for a match.
+
+- Hint 3 (the approach): Traverse root. At each node, run an isSameTree(node, subRoot) check, and return true if it, the left recursion or the right recursion succeeds. That is O(m*n). Serializing both trees with null markers and doing a substring search is a faster alternative.

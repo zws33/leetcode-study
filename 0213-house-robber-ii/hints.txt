@@ -1,0 +1,7 @@
+213. House Robber II — hints
+
+- Hint 1 (general): Reduce this to the linear version you already know how to solve.
+
+- Hint 2 (narrower): The first and last houses can't both be robbed, so at least one of them is excluded.
+
+- Hint 3 (the approach): Run linear House Robber twice, once on nums[0..n-2] and once on nums[1..n-1], and take the max. Handle n == 1 separately.

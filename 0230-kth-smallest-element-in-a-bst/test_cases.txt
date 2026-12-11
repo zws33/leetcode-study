@@ -1,0 +1,28 @@
+230. Kth Smallest Element in a BST — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Binary trees are written in level order with null for a missing child (LeetCode style), e.g. [1, null, 2] is a root 1 with right child 2. Trailing nulls are omitted.
+
+--- Case 1: k = 1 ---
+Input:
+  root = [3, 1, 4, null, 2]
+  k = 1
+Output: 1
+
+--- Case 2: k = 3 ---
+Input:
+  root = [5, 3, 6, 2, 4, null, null, 1]
+  k = 3
+Output: 3
+
+--- Case 3: largest ---
+Input:
+  root = [2, 1, 3]
+  k = 3
+Output: 3
+
+--- Case 4: single ---
+Input:
+  root = [7]
+  k = 1
+Output: 7

@@ -1,0 +1,7 @@
+238. Product of Array Except Self — hints
+
+- Hint 1 (general): Every answer combines the elements on its left with the elements on its right.
+
+- Hint 2 (narrower): If you knew the product of everything to the left of i and the product of everything to the right of i, answer[i] would be a single multiplication. Can you precompute both?
+
+- Hint 3 (the approach): Fill the output with prefix products in a left-to-right pass, then sweep right to left with a running suffix product and multiply it into each slot.

@@ -1,0 +1,7 @@
+141. Linked List Cycle — hints
+
+- Hint 1 (general): Remembering every node you've visited works, but there is an approach with constant memory.
+
+- Hint 2 (narrower): Picture two runners on a track moving at different speeds. On a loop, what eventually happens?
+
+- Hint 3 (the approach): Floyd's tortoise and hare: slow moves one step and fast moves two. If fast or fast.next becomes null there is no cycle. If slow and fast ever meet, there is a cycle.

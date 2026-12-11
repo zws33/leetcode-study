@@ -1,0 +1,30 @@
+133. Clone Graph — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Graphs are written as adjacency lists: entry i holds the neighbours of the node with value i + 1.
+The output is the cloned graph in the same adjacency-list form. It must equal the input, and none of its nodes may be objects from the input graph.
+
+--- Case 1: square ---
+Input:
+  adjList = [[2, 4], [1, 3], [2, 4], [1, 3]]
+Output: [[2, 4], [1, 3], [2, 4], [1, 3]]
+
+--- Case 2: single node ---
+Input:
+  adjList = [[]]
+Output: [[]]
+
+--- Case 3: empty graph ---
+Input:
+  adjList = []
+Output: []
+
+--- Case 4: two nodes ---
+Input:
+  adjList = [[2], [1]]
+Output: [[2], [1]]
+
+--- Case 5: triangle ---
+Input:
+  adjList = [[2, 3], [1, 3], [1, 2]]
+Output: [[2, 3], [1, 3], [1, 2]]

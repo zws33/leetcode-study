@@ -1,0 +1,33 @@
+56. Merge Intervals — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+
+--- Case 1: basic ---
+Input:
+  intervals = [[1, 3], [2, 6], [8, 10], [15, 18]]
+Output: [[1, 6], [8, 10], [15, 18]]
+
+--- Case 2: touching ---
+Input:
+  intervals = [[1, 4], [4, 5]]
+Output: [[1, 5]]
+
+--- Case 3: unsorted input ---
+Input:
+  intervals = [[4, 7], [1, 4]]
+Output: [[1, 7]]
+
+--- Case 4: contained ---
+Input:
+  intervals = [[1, 10], [2, 3], [4, 5]]
+Output: [[1, 10]]
+
+--- Case 5: single ---
+Input:
+  intervals = [[5, 5]]
+Output: [[5, 5]]
+
+--- Case 6: no overlap ---
+Input:
+  intervals = [[1, 2], [3, 4]]
+Output: [[1, 2], [3, 4]]

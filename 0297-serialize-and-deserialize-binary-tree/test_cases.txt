@@ -1,0 +1,30 @@
+297. Serialize and Deserialize Binary Tree — test cases
+
+Values are JSON. In Python, write true/false/null as True/False/None.
+Binary trees are written in level order with null for a missing child (LeetCode style), e.g. [1, null, 2] is a root 1 with right child 2. Trailing nulls are omitted.
+Each case checks the round trip: deserialize(serialize(root)) must equal the output.
+
+--- Case 1: basic ---
+Input:
+  root = [1, 2, 3, null, null, 4, 5]
+Output: [1, 2, 3, null, null, 4, 5]
+
+--- Case 2: empty ---
+Input:
+  root = []
+Output: []
+
+--- Case 3: single negative ---
+Input:
+  root = [-7]
+Output: [-7]
+
+--- Case 4: skewed ---
+Input:
+  root = [1, null, 2, null, 3]
+Output: [1, null, 2, null, 3]
+
+--- Case 5: multi-digit values ---
+Input:
+  root = [100, -200, 300, null, 45]
+Output: [100, -200, 300, null, 45]
